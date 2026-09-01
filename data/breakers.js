@@ -28,7 +28,7 @@ export const breakers = [
   { slots: [22], position: "top", amps: 20, label: "Kitchen appliance", notes: "", verified: false, circuits: [] },
   { slots: [22], position: "bottom", amps: 20, label: "Kitchen appliance", notes: "", verified: false, circuits: [] },
 
-  { slots: [23], position: "full", amps: 20, label: "Bath heat + vents", notes: "", verified: false, circuits: [] },
+  { slots: [23], position: "full", amps: 20, label: "Bath heat + vents", notes: "", verified: false, circuits: ["upstairs-bath-heat-lamp"] },
   { slots: [24, 26], position: "full", amps: 20, label: "Kitchen appliances and Upstairs outlets", notes: "", verified: false, circuits: [] },
 
   { slots: [25], position: "full", amps: 20, label: "Shop outlets", notes: "", verified: false, circuits: [] },
@@ -37,7 +37,7 @@ export const breakers = [
   { slots: [28], position: "full", amps: 15, label: "Upstairs outlets", notes: "", verified: false, circuits: [] },
 
   { slots: [29], position: "full", amps: 20, label: "", notes: "", verified: false, circuits: [] },
-  { slots: [30], position: "full", amps: 15, label: "Master bedroom", notes: "", verified: false, circuits: [] },
+  { slots: [30], position: "full", amps: 15, label: "Master bedroom", notes: "", verified: false, circuits: ["upstairs-vanity-light","upstairs-overhead-light"] },
 
   { slots: [31], position: "top", amps: 15, label: "Garage light fan", notes: "", verified: false, circuits: [] },
   { slots: [31], position: "bottom", amps: 15, label: "Smoke detectors", notes: "", verified: false, circuits: [] },
