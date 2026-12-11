@@ -5,24 +5,31 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>House Switch Map</title>
+  <link rel="stylesheet" href="https://erinpotter.com/css/site.css">
   <link rel="stylesheet" href="styles.css" />
 </head>
 
-<body>
+<body data-theme="erin">
   <div class="container">
     <header>
       <div class="hero">
-        <div class="page-nav">
-          <a class="nav-link" href="index.html">Home</a>
-          <a class="nav-link active" href="switches.html">Switches</a>
-          <a class="nav-link" href="breakers.html">Breakers</a>
-        </div>
+        <a class="back-link" href="https://erinpotter.com/projects.html">
+          ← Erin's Projects
+        </a>
 
         <h1>Switch Map</h1>
+
         <p class="subtitle">
-          Room-by-room map of switches, panels, and what everything actually does.
+          Room-by-room map of switches, panels,
+          and what everything actually does.
         </p>
-        
+
+        <nav class="app-nav">
+          <a href="index.html">House Systems Map</a>
+          <a href="switches.html" aria-current="page">Switches</a>
+          <a href="breakers.html">Breakers</a>
+        </nav>
+
         <div class="controls">
           <input id="searchInput" class="search" type="search"
             placeholder="Search by room, switch, outlet, porch light, fan..." aria-label="Search switch map" />
