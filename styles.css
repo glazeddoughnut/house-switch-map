@@ -752,3 +752,20 @@ code {
     grid-template-columns: 1fr;
   }
 }
+.hero .app-nav {
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+.home-layout {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+}
+.home-layout .room-title {
+    color: var(--accent);
+}
+@media (max-width: 980px) {
+    .home-layout {
+        grid-template-columns: 1fr;
+    }
+}
